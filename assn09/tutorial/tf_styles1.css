@@ -144,12 +144,11 @@ body > footer {
 }
 
 /* Pulldown Menu Styles */
-
-
-
+ul.submenu {
+   display: none;
+}
 
 /* New Styles Added Below */
-
 
 /* ============================
    Mobile Styles: 0px to 480px
