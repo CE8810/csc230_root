@@ -39,9 +39,9 @@ article {
 	Mobile Devices: 0 - 480 pixels
    ============================================
 */
+@media only screen and (max-width: 480px) {
 
-
-
+}
 
 /* ===================================================
 	Tablet and Desktop Devices: Greater than 480 pixels
