@@ -24,10 +24,10 @@
 
 
 /* Flex Layout Styles */
-
-
-
-
+body {
+   display: flex;
+   flex-flow: row wrap;
+}
 
 /* ============================================
 	Mobile Devices: 0 - 480 pixels
