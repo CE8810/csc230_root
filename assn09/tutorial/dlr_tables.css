@@ -21,10 +21,10 @@ table.schedule {
    width: 100%;
 }
 
-
 /* Table Cell Styles */
-
-
+table.schedule th, table.schedule td {
+   border: 1px solid gray;
+}
 
 /* Table Caption Styles */
 
