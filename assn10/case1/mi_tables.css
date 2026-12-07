@@ -20,8 +20,11 @@ table#pricing {
 }
 
 /* Column Styles */
-
-
+table#pricing th, table#pricing td {
+   border: 3px solid gray;
+   line-height: 1.4em;
+   padding: 8px;
+}
 
 /* Table Header Styles */
 
