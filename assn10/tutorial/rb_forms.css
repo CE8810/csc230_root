@@ -12,6 +12,10 @@
 */
 
 /* Form Layout Styles */
+form#survey {
+   display: flex;
+   flex-flow: row wrap;
+}
 div.formRow {
    display: flex;
    flex-flow: row wrap;
