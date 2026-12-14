@@ -10,3 +10,83 @@
 
    Filename: finalExam.css
 */
+
+/* HTML and Body Styles */
+html {
+   background: #F5F5F5;
+}
+body {
+   background-color: #4D4D4F;
+   font-family: Verdana, Tacoma, Helvetica, sans-serif;
+   font-size: 16pt;
+   color: black;
+   width: 85%;
+   margin: 0 auto;
+}
+h1 { /* TODO This is overridding my header heading styles */
+   font-family: Arial, sans-serif;
+   font-size: 22pt;
+   text-align: left;
+   letter-spacing: 2px;
+   margin: 0px;
+   padding: 15px 0px 0px 15px;
+   color: #151B54;
+}
+h3 { /* TODO This is overridding my header heading styles */
+   font-family: Arial, sans-serif;
+   font-size: 16pt;
+   text-align: left;
+   color: #004225;
+}
+p {
+   margin: 15px;
+   padding: 15px;
+}
+a {
+   text-decoration: none;
+}
+a:hover, a:active {
+	color: cadetblue;
+}
+
+/* Header styles */
+header {
+   display: grid;
+}
+header h1 {
+   font-size: 36pt;
+   margin: 35px 0px 0px;
+   padding: 15px 0px 0px 15px;
+   background-color: #C9C1C1;
+}
+header h3 {
+   font-size: 24pt;
+   margin: 0px;
+   padding: 0px 0px 15px 15px;
+   background-color: #C9C1C1;
+}
+.headerContent {
+   grid-column: 1;
+}
+.headerImage {
+   grid-column: 2;
+   justify-self: right;
+}
+
+/* Navigation list styles */
+nav {
+   background-color: #C9C1C1;
+}
+
+/* Table Styles */
+table#assignments {
+   border: none;
+   width: 90%;
+   margin-left: 30px;
+}
+table#assignments th, table#assignments td {
+   padding: 2px 5px;
+}
+
+/* Footer styles */   
+
