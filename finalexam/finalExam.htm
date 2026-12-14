@@ -10,18 +10,25 @@
     Date:   12/13/2026
 
     Required Files: finalExam.htm
+                    finalExam_reset.css
                     finalExam.css
     -->
     <meta charset="utf-8" />
     <title>CSC230 Web Design Final Project - Chris Elkins</title>
+    <link href="finalExam_reset.css" rel="stylesheet" />
+    <link href="finalExam.css" rel="stylesheet" />
 </head>
 
 <body>
     <header>
-        <h1>Christopher Elkins</h1>
-        <h3>Bachelor of Science in Information Technology</h3>
-        <p>Fall 2026</p>
-        <img src="images/fe_me.jpg" alt="Look at me!" />
+        <div class="headerContent">
+            <h1>Christopher Elkins</h1>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p>Fall 2026</p>
+        </div>
+        <div class="headerImage">
+            <img src="images/fe_me.jpg" alt="Look at me!" />
+        </div>
     </header>
 
     <nav>
@@ -61,7 +68,7 @@
                 development.
             </p>
         </aside>
-        <table class="assignments">
+        <table id="assignments">
             <tbody>
                 <tr id="week1">
                     <th colspan="2">Week 1</th>
