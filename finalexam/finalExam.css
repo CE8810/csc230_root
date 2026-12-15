@@ -14,6 +14,7 @@
 /* HTML and Body Styles */
 html {
    background: #F5F5F5;
+   height: 100%;
 }
 body {
    background-color: #4D4D4F;
@@ -22,6 +23,8 @@ body {
    color: black;
    width: 85%;
    margin: 0 auto;
+   display: flex;
+   flex-wrap: wrap;
 }
 h1 { /* TODO This is overridding my header heading styles */
    font-family: Arial, sans-serif;
@@ -51,6 +54,7 @@ a:hover, a:active {
 
 /* Header styles */
 header {
+   flex-basis: 100%;
    display: grid;
 }
 header h1 {
@@ -76,6 +80,19 @@ header h3 {
 /* Navigation list styles */
 nav {
    background-color: #C9C1C1;
+   color: black;
+   text-align: center;
+   margin: 0px;
+   padding: 0px;
+   flex-basis: 25%;
+   flex: 1;
+}
+
+/* Section styles */
+section {
+   background-color: #888B90;
+   padding: 15px;
+   flex-basis: 75%;
 }
 
 /* Table Styles */
@@ -83,10 +100,19 @@ table#assignments {
    border: none;
    width: 90%;
    margin-left: 30px;
+   table-layout: fixed;
 }
 table#assignments th, table#assignments td {
    padding: 2px 5px;
 }
-
-/* Footer styles */   
+table#assignments th {
+   background-color: #797979;
+   font-weight: bold;
+   text-align: center;
+}
+table#assignments td {
+   background-color: transparent;
+   text-align: left;
+   vertical-align: top;
+}
 
