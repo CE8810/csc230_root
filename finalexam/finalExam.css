@@ -6,7 +6,7 @@
    Stylesheet for finalExam.htm
 
    Author: Chris Elkins
-   Date:   12/13/2026
+   Date:   12/16/2026
 
    Filename: finalExam.css
 */
@@ -22,11 +22,12 @@ body {
    font-size: 16pt;
    color: black;
    width: 85%;
+   min-width: 1040px;
    margin: 0 auto;
    display: flex;
    flex-wrap: wrap;
 }
-h1 { /* TODO This is overridding my header heading styles */
+h1 {
    font-family: Arial, sans-serif;
    font-size: 22pt;
    text-align: left;
@@ -35,7 +36,7 @@ h1 { /* TODO This is overridding my header heading styles */
    padding: 15px 0px 0px 15px;
    color: #151B54;
 }
-h3 { /* TODO This is overridding my header heading styles */
+h3 {
    font-family: Arial, sans-serif;
    font-size: 16pt;
    text-align: left;
@@ -48,14 +49,17 @@ p {
 a {
    text-decoration: none;
 }
+a:link, a:visited {
+	color: #4169E1;
+}
 a:hover, a:active {
-	color: cadetblue;
+	color: #EED202;
 }
 
 /* Header styles */
 header {
    flex-basis: 100%;
-   display: grid;
+   display: flex;
 }
 header h1 {
    font-size: 36pt;
@@ -70,22 +74,31 @@ header h3 {
    background-color: #C9C1C1;
 }
 .headerContent {
-   grid-column: 1;
+   flex: 1;
 }
 .headerImage {
-   grid-column: 2;
    justify-self: right;
 }
 
 /* Navigation list styles */
 nav {
    background-color: #C9C1C1;
-   color: black;
+   color: #3C4142;
    text-align: center;
    margin: 0px;
    padding: 0px;
    flex-basis: 25%;
    flex: 1;
+}
+/* Directions stated font color should be set in the nav, 
+   the links are the only nav text, so I set it here as 
+   well, also applied a separate hover rule for nav links.
+*/
+.navList a:link, .navList a:visited {
+	color: #3C4142;
+}
+.navList a:hover, .navList a:active {
+	color: #5F9EA0;
 }
 
 /* Section styles */
@@ -112,7 +125,9 @@ table#assignments th {
 }
 table#assignments td {
    background-color: transparent;
+   color: #1C1C1C;
    text-align: left;
    vertical-align: top;
 }
+
 
